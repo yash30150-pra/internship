@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="She Can Foundation - Empowering women and girls worldwide through education, mentorship, and leadership opportunities. Join our mission today.">
+    <title>She Can Foundation | Empowering Women, Transforming Futures</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Elements -->
+    <div class="glow-bg glow-bg-1"></div>
+    <div class="glow-bg glow-bg-2"></div>
+    <div class="glow-bg glow-bg-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span class="logo-text">She Can <span class="logo-highlight">Foundation</span></span>
+            </a>
+            
+            <div class="header-actions">
+                <nav class="nav-menu">
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#stories" class="nav-link">Success Stories</a>
+                    <a href="#journeys" class="nav-link">Interactive Journeys</a>
+                    <button class="btn btn-secondary trigger-modal">Join Us</button>
+                </nav>
+                
+                <!-- Modern Dark/Light Mode Toggle -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <span class="toggle-icon-wrapper">
+                        <i class="fa-solid fa-moon icon-moon"></i>
+                        <i class="fa-solid fa-sun icon-sun"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="grid-container">
+                <!-- Hero Text Column -->
+                <div class="hero-text-col fade-in-left">
+                    <div class="badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-label">Building a Brighter Tomorrow</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Empowering Women,<br>
+                        <span class="gradient-text">Transforming Futures.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        She Can Foundation is committed to breaking barriers, fostering leadership, and providing quality education to girls and women worldwide. Together, we can construct a world of equal opportunity.
+                    </p>
+                    
+                    <!-- Primary Button -->
+                    <div class="hero-cta-wrapper">
+                        <button class="btn btn-primary btn-glow trigger-modal" id="cta-action-btn">
+                            <span>Empower A Life Today</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Micro-Statistics / Interactive Counters -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="15000">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Lives Empowered</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Global Mentors</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="12">0</span><span class="stat-plus">M+</span>
+                            <span class="stat-label">Funding Raised</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image Column -->
+                <div class="hero-img-col fade-in-right">
+                    <div class="image-wrapper-glowing">
+                        <div class="image-inner-card">
+                            <!-- Featured Image -->
+                            <img src="she_can_empowerment.png" alt="Inspirational artwork of diverse women collaborating and learning together" class="featured-img" id="featured-artwork">
+                            <div class="glass-caption">
+                                <div class="caption-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                <p class="caption-text">"When you educate a woman, you educate an entire generation."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Who We Are</span>
+                <h2 class="section-title">Enabling Equity and Leadership</h2>
+                <p class="section-subtitle">We build supportive networks, deliver essential educational skills, and pave pathways for economic independence.</p>
+            </div>
+
+            <div class="about-grid">
+                <!-- About Card 1 -->
+                <div class="about-card">
+                    <div class="about-card-icon card-icon-purple">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+                    <h3>Inclusive Education</h3>
+                    <p>Providing scholarships, digital literacy kits, and high-quality educational resources to underrepresented girls in STEM and humanities.</p>
+                </div>
+
+                <!-- About Card 2 -->
+                <div class="about-card">
+                    <div class="about-card-icon card-icon-pink">
+                        <i class="fa-solid fa-users-viewfinder"></i>
+                    </div>
+                    <h3>Global Mentorship</h3>
+                    <p>Connecting rising female leaders with industry experts and corporate guides to accelerate growth and career readiness.</p>
+                </div>
+
+                <!-- About Card 3 -->
+                <div class="about-card">
+                    <div class="about-card-icon card-icon-gold">
+                        <i class="fa-solid fa-hand-holding-hand"></i>
+                    </div>
+                    <h3>Advocacy & Outreach</h3>
+                    <p>Challenging systemic barriers and conducting global advocacy campaigns to secure policy shifts promoting gender equity.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slider Section: Success Stories -->
+        <section id="stories" class="stories-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Success Stories</span>
+                <h2 class="section-title">Voices of Transformation</h2>
+                <p class="section-subtitle">Real achievements from scholars who broke boundaries and established leadership models globally.</p>
+            </div>
+
+            <!-- Testimonial Slider Structure -->
+            <div class="slider-container">
+                <div class="slider-track" id="testimonial-slider">
+                    
+                    <!-- Slide 1 -->
+                    <div class="slide active">
+                        <div class="slide-content">
+                            <div class="slide-quote-wrapper">
+                                <i class="fa-solid fa-quote-left quote-large-bg"></i>
+                                <p class="slide-quote">"The engineering scholarship from She Can Foundation didn't just fund my classes; it gave me the mentorship to stand tall in a room where I was the only woman. Today, I lead a robotics team."</p>
+                                <div class="slide-author">
+                                    <div class="author-info">
+                                        <h4 class="author-name">Amina Al-Mansoor</h4>
+                                        <span class="author-title">Lead Automation Architect, TechLabs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <div class="slide-quote-wrapper">
+                                <i class="fa-solid fa-quote-left quote-large-bg"></i>
+                                <p class="slide-quote">"Starting a rural organic farm project seemed impossible until She Can stepped in with seed funding and business literacy training. Now, our collective employs eighteen local women."</p>
+                                <div class="slide-author">
+                                    <div class="author-info">
+                                        <h4 class="author-name">Elena Rostova</h4>
+                                        <span class="author-title">Founder, GreenRoots Agricultural Collective</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <div class="slide-quote-wrapper">
+                                <i class="fa-solid fa-quote-left quote-large-bg"></i>
+                                <p class="slide-quote">"Growing up in an orphanage, access to high-quality code camps was an unreachable dream. The foundation provided computing hardware and a direct mentor. I am now a junior web engineer!"</p>
+                                <div class="slide-author">
+                                    <div class="author-info">
+                                        <h4 class="author-name">Tanya Mwangi</h4>
+                                        <span class="author-title">Front-End Developer, DevSprints</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-arrow prev-arrow" id="slide-prev" aria-label="Previous story"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="slider-dots-container"></div>
+                    <button class="slider-arrow next-arrow" id="slide-next" aria-label="Next story"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabbed Section: Interactive Storytelling Journeys -->
+        <section id="journeys" class="journeys-section scroll-reveal">
+            <div class="section-header">
+                <span class="section-tag">Interactive Journeys</span>
+                <h2 class="section-title">Explore Pathways of Impact</h2>
+                <p class="section-subtitle">Select a focal discipline to explore how we construct a journey of transformation from education to leadership.</p>
+            </div>
+
+            <!-- Tab Container -->
+            <div class="tabs-container">
+                <div class="tab-headers">
+                    <button class="tab-btn active" data-tab="tab-stem">
+                        <i class="fa-solid fa-code-branch"></i>
+                        <span>STEM & Technology</span>
+                    </button>
+                    <button class="tab-btn" data-tab="tab-leadership">
+                        <i class="fa-solid fa-users-line"></i>
+                        <span>Leadership & Enterprise</span>
+                    </button>
+                    <button class="tab-btn" data-tab="tab-advocacy">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        <span>Advocacy & Arts</span>
+                    </button>
+                </div>
+
+                <div class="tab-contents">
+                    <!-- STEM Tab -->
+                    <div class="tab-panel active" id="tab-stem">
+                        <div class="journey-card">
+                            <div class="journey-description">
+                                <h3>Bridging the Digital Divide</h3>
+                                <p>We equip girls with programming skills, artificial intelligence training, and professional coding toolkits to establish them as creators, not just consumers, of technology.</p>
+                                
+                                <ul class="journey-milestones">
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-1"></i></span>
+                                        <div>
+                                            <strong>Code Bootcamps</strong>
+                                            <p>12-week comprehensive coding courses in HTML, CSS, JavaScript, and database structures.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-2"></i></span>
+                                        <div>
+                                            <strong>AI & Data Mentoring</strong>
+                                            <p>Personalized deep-dive sessions with cloud engineers and technology mentors.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-3"></i></span>
+                                        <div>
+                                            <strong>Placement Hub</strong>
+                                            <p>Access to tech internships and fully-funded university entry scholarships.</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="journey-visual">
+                                <div class="visual-placeholder visual-stem">
+                                    <i class="fa-solid fa-laptop-code"></i>
+                                    <span>Coding Futures</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leadership Tab -->
+                    <div class="tab-panel" id="tab-leadership">
+                        <div class="journey-card">
+                            <div class="journey-description">
+                                <h3>Incubating Business Innovators</h3>
+                                <p>Fostering entrepreneurship by coaching aspiring female business founders, providing micro-grants, and teaching scalable finance management strategies.</p>
+                                
+                                <ul class="journey-milestones">
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-1"></i></span>
+                                        <div>
+                                            <strong>Idea Incubators</strong>
+                                            <p>Assessing local market needs, defining products, and drafting robust business proposals.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-2"></i></span>
+                                        <div>
+                                            <strong>Micro-Grant Funding</strong>
+                                            <p>Providing essential zero-equity initial launch funding and equipment grants.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-3"></i></span>
+                                        <div>
+                                            <strong>Executive Networks</strong>
+                                            <p>Joining female-led executive councils for ongoing cross-collaboration and supply chain integration.</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="journey-visual">
+                                <div class="visual-placeholder visual-leadership">
+                                    <i class="fa-solid fa-award"></i>
+                                    <span>Executive Growth</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Advocacy Tab -->
+                    <div class="tab-panel" id="tab-advocacy">
+                        <div class="journey-card">
+                            <div class="journey-description">
+                                <h3>Amplifying Underrepresented Voices</h3>
+                                <p>Using visual arts, multimedia journalism, and public policy advocacy campaigns to challenge discrimination and build safe, inclusive communities.</p>
+                                
+                                <ul class="journey-milestones">
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-1"></i></span>
+                                        <div>
+                                            <strong>Creative Workshops</strong>
+                                            <p>Instruction in filmmaking, writing, and digital art to frame powerful narratives.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-2"></i></span>
+                                        <div>
+                                            <strong>Grassroots Rallies</strong>
+                                            <p>Organizing local legal assemblies, workshops, and safe digital forums.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span class="milestone-icon"><i class="fa-solid fa-3"></i></span>
+                                        <div>
+                                            <strong>Policy Submissions</strong>
+                                            <p>Formulating briefs presented to corporate and state panels advocating for wage-equity and safety legislation.</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="journey-visual">
+                                <div class="visual-placeholder visual-advocacy">
+                                    <i class="fa-solid fa-masks-theater"></i>
+                                    <span>Creative Impact</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Interactive Pledge/Action Modal -->
+    <div class="modal-overlay" id="action-modal">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="close-modal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="modal-body" id="modal-form-content">
+                <h2 class="modal-title">Join the <span class="gradient-text">She Can</span> Movement</h2>
+                <p class="modal-desc">Your voice, support, and dedication can ignite change. Choose how you wish to stand with us today.</p>
+                
+                <!-- Customized Form Validation Features -->
+                <form id="pledge-form" novalidate>
+                    <div class="form-group">
+                        <label for="user-name">Your Full Name</label>
+                        <input type="text" id="user-name" placeholder="e.g., Sarah Jenkins">
+                        <div class="error-container" id="error-user-name"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cause-type">Choose a Cause to Support</label>
+                        <select id="cause-type">
+                            <option value="" disabled selected>Select an area...</option>
+                            <option value="Education">Girls in STEM & Tech Education</option>
+                            <option value="Mentorship">Career Mentorship & Coaching</option>
+                            <option value="Scholarship">Undergraduate & School Scholarships</option>
+                            <option value="General">Spread Awareness & Voluntarism</option>
+                        </select>
+                        <div class="error-container" id="error-cause-type"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-message">Send a Note of Encouragement</label>
+                        <textarea id="user-message" rows="3" placeholder="Write an inspiring word for our scholars..."></textarea>
+                        <div class="error-container" id="error-user-message"></div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full-width">
+                        <span>Submit My Pledge</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success State -->
+            <div class="modal-success-state hidden" id="modal-success-content">
+                <div class="success-icon-wrapper">
+                    <div class="success-glowing-circle"></div>
+                    <i class="fa-solid fa-circle-check success-check-icon"></i>
+                </div>
+                <h2 class="success-title">Thank You, <span id="success-user-name">Friend</span>!</h2>
+                <p class="success-text">Your encouraging message has been added to our digital inspiration wall. Together, we are creating a world where every girl can declare: <strong>"Yes, She Can!"</strong></p>
+                <div class="pledge-summary-box">
+                    <span class="summary-pill" id="success-pledge-cause">Education</span>
+                    <p class="summary-quote" id="success-pledge-quote">"Inspiring text goes here"</p>
+                </div>
+                <button class="btn btn-secondary btn-full-width" id="btn-success-close">Back to Home</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand-col">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <span class="logo-text">She Can <span class="logo-highlight">Foundation</span></span>
+                </a>
+                <p class="footer-tagline">Nurturing dreams, bridging equity, and inspiring leaders of tomorrow.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-col">
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a href="#" class="trigger-modal">Partner with Us</a></li>
+                    <li><a href="#" class="trigger-modal">Become a Mentor</a></li>
+                    <li><a href="#" class="trigger-modal">Donate Funds</a></li>
+                    <li><a href="#" class="trigger-modal">Volunteer Programs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter-col">
+                <h4>Stay Updated</h4>
+                <p>Subscribe to our newsletter to receive highlights of stories, breakthroughs, and campaign updates.</p>
+                
+                <!-- Dynamic Newsletter Form Validation -->
+                <form class="footer-form" id="newsletter-form" novalidate>
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsletter-email" placeholder="Email Address" aria-label="Email Address">
+                        <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                    <div class="error-container" id="error-newsletter-email"></div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 She Can Foundation. All rights reserved. Registered NGO #108749-C. Created with love for global empowerment.</p>
+        </div>
+    </footer>
+
+    <!-- Core Interactions Script -->
+    <script src="script.js"></script>
+</body>
+</html>
